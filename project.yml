@@ -1,0 +1,19 @@
+name: NextBus
+options:
+  bundleIdPrefix: com.user
+  deploymentTarget:
+    macOS: "13.0"
+targets:
+  NextBus:
+    type: application
+    platform: macOS
+    sources: [NextBus]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.user.NextBus
+        INFOPLIST_FILE: NextBus/Resources/Info.plist
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "YES"
+        DEVELOPMENT_TEAM: ""

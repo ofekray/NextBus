@@ -1,0 +1,358 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BD19B787A8A2FB3359A8125 /* ArrivalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63221C7FB03DDAB20EF98D6A /* ArrivalsView.swift */; };
+		34476A437FB4B37383095E1E /* ConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 731A514C935E788F4AFD45CF /* ConfigStore.swift */; };
+		80AD7C939B63F2A9DA4D5F4B /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3148B77AFA433FD6B2E0B5DB /* APIService.swift */; };
+		B51C771700A7E99A029F79B5 /* MonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C18520BFB0EF7B9CA062CCA /* MonitorService.swift */; };
+		BCCA37FE33899E39775D50D1 /* NextBusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB4E0099C4A5D93F06BA222 /* NextBusApp.swift */; };
+		C161690C396580DC08306835 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DCC15C3071AB27C49D7C76C /* SettingsView.swift */; };
+		C390D5D0913E1CCF0D0A4C57 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3579F1EC65A36A236840F259 /* MenuBarView.swift */; };
+		DC94133CDF258CFCF1610091 /* BusModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E74CD1C61261EA5D0BB97D1 /* BusModels.swift */; };
+		F6ED4B8446C74C3733B229F5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA1391CBB73AF039DEF6C7C /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		065C4BFF0A096838DC721A2A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1FB4E0099C4A5D93F06BA222 /* NextBusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextBusApp.swift; sourceTree = "<group>"; };
+		3148B77AFA433FD6B2E0B5DB /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		3579F1EC65A36A236840F259 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		5E74CD1C61261EA5D0BB97D1 /* BusModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusModels.swift; sourceTree = "<group>"; };
+		63221C7FB03DDAB20EF98D6A /* ArrivalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrivalsView.swift; sourceTree = "<group>"; };
+		731A514C935E788F4AFD45CF /* ConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigStore.swift; sourceTree = "<group>"; };
+		7DCC15C3071AB27C49D7C76C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8C18520BFB0EF7B9CA062CCA /* MonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorService.swift; sourceTree = "<group>"; };
+		ACA1391CBB73AF039DEF6C7C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D24660A81D087A6EAB9D5A2F /* NextBus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NextBus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10F4A692F6F2A50AADF16F89 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				065C4BFF0A096838DC721A2A /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4B4D030F5D2713B7AA5617E2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5E74CD1C61261EA5D0BB97D1 /* BusModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4C1BDBC86A24C59BAC51C0B6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				63221C7FB03DDAB20EF98D6A /* ArrivalsView.swift */,
+				3579F1EC65A36A236840F259 /* MenuBarView.swift */,
+				7DCC15C3071AB27C49D7C76C /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DDFDA950AE9AB6A81FA00C4B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3148B77AFA433FD6B2E0B5DB /* APIService.swift */,
+				731A514C935E788F4AFD45CF /* ConfigStore.swift */,
+				8C18520BFB0EF7B9CA062CCA /* MonitorService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E5EE0D85ECB39D6C3B0DAA36 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D24660A81D087A6EAB9D5A2F /* NextBus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8016CEB37D23C16521A9657 /* NextBus */ = {
+			isa = PBXGroup;
+			children = (
+				ACA1391CBB73AF039DEF6C7C /* AppDelegate.swift */,
+				1FB4E0099C4A5D93F06BA222 /* NextBusApp.swift */,
+				4B4D030F5D2713B7AA5617E2 /* Models */,
+				10F4A692F6F2A50AADF16F89 /* Resources */,
+				DDFDA950AE9AB6A81FA00C4B /* Services */,
+				4C1BDBC86A24C59BAC51C0B6 /* Views */,
+			);
+			path = NextBus;
+			sourceTree = "<group>";
+		};
+		FE61F8859398FCFC366A2941 = {
+			isa = PBXGroup;
+			children = (
+				E8016CEB37D23C16521A9657 /* NextBus */,
+				E5EE0D85ECB39D6C3B0DAA36 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CB38A6251C5AC8DF7D7201D8 /* NextBus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44455EBC2D19197783211C85 /* Build configuration list for PBXNativeTarget "NextBus" */;
+			buildPhases = (
+				55D5A6154DCB83EBB9402F38 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NextBus;
+			packageProductDependencies = (
+			);
+			productName = NextBus;
+			productReference = D24660A81D087A6EAB9D5A2F /* NextBus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		54D22D26CD6956A16769645E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CB38A6251C5AC8DF7D7201D8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 8BEC623B06CDF87E862A2224 /* Build configuration list for PBXProject "NextBus" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FE61F8859398FCFC366A2941;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB38A6251C5AC8DF7D7201D8 /* NextBus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		55D5A6154DCB83EBB9402F38 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80AD7C939B63F2A9DA4D5F4B /* APIService.swift in Sources */,
+				F6ED4B8446C74C3733B229F5 /* AppDelegate.swift in Sources */,
+				0BD19B787A8A2FB3359A8125 /* ArrivalsView.swift in Sources */,
+				DC94133CDF258CFCF1610091 /* BusModels.swift in Sources */,
+				34476A437FB4B37383095E1E /* ConfigStore.swift in Sources */,
+				C390D5D0913E1CCF0D0A4C57 /* MenuBarView.swift in Sources */,
+				B51C771700A7E99A029F79B5 /* MonitorService.swift in Sources */,
+				BCCA37FE33899E39775D50D1 /* NextBusApp.swift in Sources */,
+				C161690C396580DC08306835 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C8906C8AB9F531B1AA2BFDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = NextBus/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.user.NextBus;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1559767CB91CA72260D7C0EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = NextBus/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.user.NextBus;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		573CECD6FB8097C0EBD4A07E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F51F975268644A4C561AF6AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		44455EBC2D19197783211C85 /* Build configuration list for PBXNativeTarget "NextBus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C8906C8AB9F531B1AA2BFDC /* Debug */,
+				1559767CB91CA72260D7C0EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8BEC623B06CDF87E862A2224 /* Build configuration list for PBXProject "NextBus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F51F975268644A4C561AF6AF /* Debug */,
+				573CECD6FB8097C0EBD4A07E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 54D22D26CD6956A16769645E /* Project object */;
+}
