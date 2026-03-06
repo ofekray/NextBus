@@ -26,6 +26,9 @@ build/
 # Project-specific: built app bundle
 NextBus.app/
 
+# Generated Xcode project (use `xcodegen generate` to recreate)
+NextBus.xcodeproj/
+
 # SwiftPM
 .build/
 .swiftpm/
